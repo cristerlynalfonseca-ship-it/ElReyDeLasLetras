@@ -20,7 +20,7 @@ Actualmente existen muchos juegos de palabras que son repetitivos y poco motivad
 
 ---
 
-## Usuario Objetivo (Perfil)
+## El Objetivo con los Usuario.
 - Estudiantes de secundaria.
 - Estudiantes universitarios.
 - Personas que desean mejorar su vocabulario.
