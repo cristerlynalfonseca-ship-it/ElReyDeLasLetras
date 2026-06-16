@@ -2,7 +2,7 @@
 
 # Ficha de Idea de Producto
 
-## Nombre Tentativo de la App
+## Nombre
 
 # El Rey de las Letras
 
